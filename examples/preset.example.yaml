@@ -1,0 +1,65 @@
+# 例: 電気電子工学実験用プリセット (theory of operation: copy this into
+#     ~/.latex-report/presets/ 配下、または `--import-preset` で取り込み)
+#
+# - re_prompt_fields はプリセット読込時に毎回訊くフィールド。
+# - meta.* は preset 値として既定でセットされる (空 Enter で残る)。
+# - layout / features は紙面・パッケージのプリセット。
+schema_version: '1'
+saved_at: '2026-05-02T15:00:00'
+name: 電気電子R例
+re_prompt_fields:
+  - folder_name
+  - title
+  - activity_date
+  - header_right
+report_type: lab
+profile: medium
+meta:
+  folder_name: R-example
+  title: ホール効果   # サンプル
+  author_name: 山田 太郎
+  author_id: '082300000'
+  activity_date: '2026-05-15'
+  advisor: 鈴木 教授
+  group_number: 32班
+  coauthors:
+    - ['082300001', '佐藤 花子']
+    - ['082300002', '田中 次郎']
+  report_series: 電気・電子工学実験報告書
+  header_right: 電気電子情報工学実験第1レポート
+  labels_override: null
+layout:
+  paper_size: a4paper
+  font_size: 11pt
+  margin_top: 30
+  margin_bottom: 30
+  margin_left: 25
+  margin_right: 25
+  baselinestretch: 1.5
+  main_font: Times New Roman
+  columns: 1
+  link_color: blue
+  cite_color: red
+  url_color: green
+features:
+  titlepage: true
+  titlepage_grade_box: true
+  submission_date_row: true
+  table_of_contents: true
+  toc_depth: 2
+  abstract: false
+  body_template: experiment
+  bibliography: false
+  bib_style: junsrt
+  packages:
+    math_basic: true
+    siunitx: true
+    figures: true
+    multicol: true
+    algorithm2e: true
+    minted: false
+    listings: false
+    pdfpages: false
+    mdframed: false
+    media9: false
+  main_filename: main.tex

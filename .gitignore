@@ -1,0 +1,52 @@
+# --- ユーザー設定 (個人情報を含むためコミット対象外) ---
+.latex-report/
+
+# --- 生成されたレポート ---
+reports/
+
+# --- Claude Code / 開発ハーネスのローカル状態 ---
+.claude/
+
+# --- LaTeX 中間生成物 ---
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.bcf
+*.run.xml
+*.idx
+*.ind
+*.lof
+*.lot
+_minted*/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- エディタ / OS ---
+.DS_Store
+.vscode/launch.json
+.vscode/tasks.json
+.idea/
+*.swp
+*~
+
+# --- ローカルメモ / 友人の元 zip ---
+latex - コピー.zip
+*.zip
